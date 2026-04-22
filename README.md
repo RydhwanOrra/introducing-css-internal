@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
      <meta charset="UTF-8">
-     <title>Google</title>
+     <title>CSS Internal</title>
      <style> 
      h1 {
        color: red;
